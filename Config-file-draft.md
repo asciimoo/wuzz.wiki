@@ -8,8 +8,8 @@
 OS  | Path
 ----|----------------------------
 Linux | `~/.config/wuzz/config`
-OSX | ?
-Windows | ?
+OSX | `~/.config/wuzz/config`
+Windows | `%HomePath%\wuzz\config.toml`
 
 
 ## Scheme Proposal
