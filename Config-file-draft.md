@@ -20,8 +20,9 @@ Windows | `%HomePath%\wuzz\config.toml`
 
 Global config values
 
- - default timeout
- - pretty print
+ - default timeout (int)
+ - pretty print (bool)
+ - preserve scroll position (bool)
  - ..
 
 
