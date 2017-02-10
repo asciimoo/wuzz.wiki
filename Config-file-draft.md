@@ -23,6 +23,7 @@ Global config values
  - default timeout (int)
  - pretty print (bool)
  - preserve scroll position (bool)
+ - default URL scheme
  - ..
 
 
