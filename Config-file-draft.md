@@ -35,8 +35,12 @@ Example:
 ```toml
 # global keys
 [keys]
-"C-n" = "nextView"
-"C-p" = "prevView"
+
+  # global keys
+  [keys.global]
+  "C-n" = "nextView"
+  "C-p" = "prevView"
+
   # window specific keys
   [keys.responseBody]
   "C-n" = "scrollDown" # overwrites [keys] C-n
